@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:06:35.883Z",
+  "generatedAt": "2026-12-14T13:38:32.639Z",
   "summary": {
     "healthScore": 100,
     "openIssues": 0,
@@ -9,7 +9,7 @@
   },
   "remediationProgress": {
     "hasBaseline": true,
-    "previousGeneratedAt": "2026-12-01T04:04:32.567Z",
+    "previousGeneratedAt": "2026-12-08T03:06:35.883Z",
     "openDelta": 0,
     "highImpactDelta": 0,
     "healthDelta": 0,
